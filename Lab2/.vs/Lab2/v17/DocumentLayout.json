@@ -1,0 +1,672 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\task_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|solutionrelative:task_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{914FA515-EB35-4895-81D2-CF7996C53874}|Task_1\\Task_1.csproj|c:\\users\\user\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\kpz\\lab2\\task_1\\website.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{914FA515-EB35-4895-81D2-CF7996C53874}|Task_1\\Task_1.csproj|solutionrelative:task_1\\website.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{914FA515-EB35-4895-81D2-CF7996C53874}|Task_1\\Task_1.csproj|c:\\users\\user\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\kpz\\lab2\\task_1\\subscriptioncreator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{914FA515-EB35-4895-81D2-CF7996C53874}|Task_1\\Task_1.csproj|solutionrelative:task_1\\subscriptioncreator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{914FA515-EB35-4895-81D2-CF7996C53874}|Task_1\\Task_1.csproj|c:\\users\\user\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\kpz\\lab2\\task_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{914FA515-EB35-4895-81D2-CF7996C53874}|Task_1\\Task_1.csproj|solutionrelative:task_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{914FA515-EB35-4895-81D2-CF7996C53874}|Task_1\\Task_1.csproj|c:\\users\\user\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\kpz\\lab2\\task_1\\premiumsubscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{914FA515-EB35-4895-81D2-CF7996C53874}|Task_1\\Task_1.csproj|solutionrelative:task_1\\premiumsubscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{914FA515-EB35-4895-81D2-CF7996C53874}|Task_1\\Task_1.csproj|c:\\users\\user\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\kpz\\lab2\\task_1\\mobileapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{914FA515-EB35-4895-81D2-CF7996C53874}|Task_1\\Task_1.csproj|solutionrelative:task_1\\mobileapp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{914FA515-EB35-4895-81D2-CF7996C53874}|Task_1\\Task_1.csproj|C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\task_1\\managercall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{914FA515-EB35-4895-81D2-CF7996C53874}|Task_1\\Task_1.csproj|solutionrelative:task_1\\managercall.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{914FA515-EB35-4895-81D2-CF7996C53874}|Task_1\\Task_1.csproj|c:\\users\\user\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\kpz\\lab2\\task_1\\isubscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{914FA515-EB35-4895-81D2-CF7996C53874}|Task_1\\Task_1.csproj|solutionrelative:task_1\\isubscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{914FA515-EB35-4895-81D2-CF7996C53874}|Task_1\\Task_1.csproj|c:\\users\\user\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\kpz\\lab2\\task_1\\educationalsubscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{914FA515-EB35-4895-81D2-CF7996C53874}|Task_1\\Task_1.csproj|solutionrelative:task_1\\educationalsubscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{914FA515-EB35-4895-81D2-CF7996C53874}|Task_1\\Task_1.csproj|c:\\users\\user\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\kpz\\lab2\\task_1\\domesticsubscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{914FA515-EB35-4895-81D2-CF7996C53874}|Task_1\\Task_1.csproj|solutionrelative:task_1\\domesticsubscription.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2737ED25-8C85-4FD7-AE64-778F4FF9B292}|Task_5\\Task_5.csproj|c:\\users\\user\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\kpz\\lab2\\task_5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2737ED25-8C85-4FD7-AE64-778F4FF9B292}|Task_5\\Task_5.csproj|solutionrelative:task_5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2737ED25-8C85-4FD7-AE64-778F4FF9B292}|Task_5\\Task_5.csproj|C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\task_5\\characterdirector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2737ED25-8C85-4FD7-AE64-778F4FF9B292}|Task_5\\Task_5.csproj|solutionrelative:task_5\\characterdirector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2737ED25-8C85-4FD7-AE64-778F4FF9B292}|Task_5\\Task_5.csproj|C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\task_5\\enemybuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2737ED25-8C85-4FD7-AE64-778F4FF9B292}|Task_5\\Task_5.csproj|solutionrelative:task_5\\enemybuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2737ED25-8C85-4FD7-AE64-778F4FF9B292}|Task_5\\Task_5.csproj|C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\task_5\\herobuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2737ED25-8C85-4FD7-AE64-778F4FF9B292}|Task_5\\Task_5.csproj|solutionrelative:task_5\\herobuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2737ED25-8C85-4FD7-AE64-778F4FF9B292}|Task_5\\Task_5.csproj|C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\task_5\\icharacterbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2737ED25-8C85-4FD7-AE64-778F4FF9B292}|Task_5\\Task_5.csproj|solutionrelative:task_5\\icharacterbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2737ED25-8C85-4FD7-AE64-778F4FF9B292}|Task_5\\Task_5.csproj|C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\task_5\\character.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2737ED25-8C85-4FD7-AE64-778F4FF9B292}|Task_5\\Task_5.csproj|solutionrelative:task_5\\character.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17F09289-DE11-4903-B4B8-ECAE84583122}|Task_4\\Task_4.csproj|C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\task_4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17F09289-DE11-4903-B4B8-ECAE84583122}|Task_4\\Task_4.csproj|solutionrelative:task_4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17F09289-DE11-4903-B4B8-ECAE84583122}|Task_4\\Task_4.csproj|C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\task_4\\virus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17F09289-DE11-4903-B4B8-ECAE84583122}|Task_4\\Task_4.csproj|solutionrelative:task_4\\virus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A97E5620-F47D-45DB-9AE0-98D6DBC614CB}|Task_3\\Task_3.csproj|C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\task_3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A97E5620-F47D-45DB-9AE0-98D6DBC614CB}|Task_3\\Task_3.csproj|solutionrelative:task_3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A97E5620-F47D-45DB-9AE0-98D6DBC614CB}|Task_3\\Task_3.csproj|C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\task_3\\authenticator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A97E5620-F47D-45DB-9AE0-98D6DBC614CB}|Task_3\\Task_3.csproj|solutionrelative:task_3\\authenticator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\task_2\\interfaces\\ismartphone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|solutionrelative:task_2\\interfaces\\ismartphone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\task_2\\factories\\kiaomifactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|solutionrelative:task_2\\factories\\kiaomifactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\task_2\\factories\\balaxyfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|solutionrelative:task_2\\factories\\balaxyfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\task_2\\factories\\itechfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|solutionrelative:task_2\\factories\\itechfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\task_2\\factories\\ipronefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|solutionrelative:task_2\\factories\\ipronefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\task_2\\interfaces\\inetbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|solutionrelative:task_2\\interfaces\\inetbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\task_2\\interfaces\\ilaptop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|solutionrelative:task_2\\interfaces\\ilaptop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\task_2\\interfaces\\iebook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|solutionrelative:task_2\\interfaces\\iebook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\task_2\\devices\\kiaomi\\kiaomismartphone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|solutionrelative:task_2\\devices\\kiaomi\\kiaomismartphone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\task_2\\devices\\kiaomi\\kiaomiebook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|solutionrelative:task_2\\devices\\kiaomi\\kiaomiebook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\task_2\\devices\\kiaomi\\kiaominetbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|solutionrelative:task_2\\devices\\kiaomi\\kiaominetbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\task_2\\devices\\kiaomi\\kiaomilaptop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|solutionrelative:task_2\\devices\\kiaomi\\kiaomilaptop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\task_2\\devices\\iprone\\ipronesmartphone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|solutionrelative:task_2\\devices\\iprone\\ipronesmartphone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\task_2\\devices\\iprone\\iproneebook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|solutionrelative:task_2\\devices\\iprone\\iproneebook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\task_2\\devices\\iprone\\ipronenetbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|solutionrelative:task_2\\devices\\iprone\\ipronenetbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\task_2\\devices\\iprone\\ipronelaptop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|solutionrelative:task_2\\devices\\iprone\\ipronelaptop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\task_2\\devices\\balaxy\\balaxysmartphone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|solutionrelative:task_2\\devices\\balaxy\\balaxysmartphone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\task_2\\devices\\balaxy\\balaxyebook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|solutionrelative:task_2\\devices\\balaxy\\balaxyebook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\task_2\\devices\\balaxy\\balaxynetbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|solutionrelative:task_2\\devices\\balaxy\\balaxynetbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\task_2\\devices\\balaxy\\balaxylaptop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DBF25C7-5BC3-4CD2-BDED-EB5D601DAC5B}|Task_2\\Task_2.csproj|solutionrelative:task_2\\devices\\balaxy\\balaxylaptop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ManagerCall.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_1\\ManagerCall.cs",
+              "RelativeDocumentMoniker": "Task_1\\ManagerCall.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_1\\ManagerCall.cs",
+              "RelativeToolTip": "Task_1\\ManagerCall.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T13:04:59.048Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WebSite.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_1\\WebSite.cs",
+              "RelativeDocumentMoniker": "Task_1\\WebSite.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_1\\WebSite.cs",
+              "RelativeToolTip": "Task_1\\WebSite.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T14:43:26.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SubscriptionCreator.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_1\\SubscriptionCreator.cs",
+              "RelativeDocumentMoniker": "Task_1\\SubscriptionCreator.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_1\\SubscriptionCreator.cs",
+              "RelativeToolTip": "Task_1\\SubscriptionCreator.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T14:43:22.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PremiumSubscription.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_1\\PremiumSubscription.cs",
+              "RelativeDocumentMoniker": "Task_1\\PremiumSubscription.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_1\\PremiumSubscription.cs",
+              "RelativeToolTip": "Task_1\\PremiumSubscription.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T14:42:41.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MobileApp.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_1\\MobileApp.cs",
+              "RelativeDocumentMoniker": "Task_1\\MobileApp.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_1\\MobileApp.cs",
+              "RelativeToolTip": "Task_1\\MobileApp.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T14:42:40.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ISubscription.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_1\\ISubscription.cs",
+              "RelativeDocumentMoniker": "Task_1\\ISubscription.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_1\\ISubscription.cs",
+              "RelativeToolTip": "Task_1\\ISubscription.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T14:42:39.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Program.cs",
+              "RelativeDocumentMoniker": "Task_2\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Program.cs",
+              "RelativeToolTip": "Task_2\\Program.cs",
+              "ViewState": "AQIAABYAAAAAAAAAAADwvy0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T13:21:53.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EducationalSubscription.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_1\\EducationalSubscription.cs",
+              "RelativeDocumentMoniker": "Task_1\\EducationalSubscription.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_1\\EducationalSubscription.cs",
+              "RelativeToolTip": "Task_1\\EducationalSubscription.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T14:42:38.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_1\\Program.cs",
+              "RelativeDocumentMoniker": "Task_1\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_1\\Program.cs",
+              "RelativeToolTip": "Task_1\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T14:42:33.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DomesticSubscription.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_1\\DomesticSubscription.cs",
+              "RelativeDocumentMoniker": "Task_1\\DomesticSubscription.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_1\\DomesticSubscription.cs",
+              "RelativeToolTip": "Task_1\\DomesticSubscription.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T14:42:32.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CharacterDirector.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_5\\CharacterDirector.cs",
+              "RelativeDocumentMoniker": "Task_5\\CharacterDirector.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_5\\CharacterDirector.cs",
+              "RelativeToolTip": "Task_5\\CharacterDirector.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T13:39:36.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EnemyBuilder.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_5\\EnemyBuilder.cs",
+              "RelativeDocumentMoniker": "Task_5\\EnemyBuilder.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_5\\EnemyBuilder.cs",
+              "RelativeToolTip": "Task_5\\EnemyBuilder.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T13:39:11.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "HeroBuilder.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_5\\HeroBuilder.cs",
+              "RelativeDocumentMoniker": "Task_5\\HeroBuilder.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_5\\HeroBuilder.cs",
+              "RelativeToolTip": "Task_5\\HeroBuilder.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwA8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T13:38:50.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ICharacterBuilder.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_5\\ICharacterBuilder.cs",
+              "RelativeDocumentMoniker": "Task_5\\ICharacterBuilder.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_5\\ICharacterBuilder.cs",
+              "RelativeToolTip": "Task_5\\ICharacterBuilder.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T13:38:25.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Character.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_5\\Character.cs",
+              "RelativeDocumentMoniker": "Task_5\\Character.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_5\\Character.cs",
+              "RelativeToolTip": "Task_5\\Character.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T13:37:53.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_5\\Program.cs",
+              "RelativeDocumentMoniker": "Task_5\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_5\\Program.cs",
+              "RelativeToolTip": "Task_5\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwBAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T13:36:57.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Virus.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_4\\Virus.cs",
+              "RelativeDocumentMoniker": "Task_4\\Virus.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_4\\Virus.cs",
+              "RelativeToolTip": "Task_4\\Virus.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T13:35:22.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_4\\Program.cs",
+              "RelativeDocumentMoniker": "Task_4\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_4\\Program.cs",
+              "RelativeToolTip": "Task_4\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T13:35:03.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Authenticator.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_3\\Authenticator.cs",
+              "RelativeDocumentMoniker": "Task_3\\Authenticator.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_3\\Authenticator.cs",
+              "RelativeToolTip": "Task_3\\Authenticator.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T13:33:40.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_3\\Program.cs",
+              "RelativeDocumentMoniker": "Task_3\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_3\\Program.cs",
+              "RelativeToolTip": "Task_3\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T13:33:17.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IProneFactory.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Factories\\IProneFactory.cs",
+              "RelativeDocumentMoniker": "Task_2\\Factories\\IProneFactory.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Factories\\IProneFactory.cs",
+              "RelativeToolTip": "Task_2\\Factories\\IProneFactory.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T13:18:06.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "BalaxyFactory.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Factories\\BalaxyFactory.cs",
+              "RelativeDocumentMoniker": "Task_2\\Factories\\BalaxyFactory.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Factories\\BalaxyFactory.cs",
+              "RelativeToolTip": "Task_2\\Factories\\BalaxyFactory.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T13:18:28.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "INetbook.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Interfaces\\INetbook.cs",
+              "RelativeDocumentMoniker": "Task_2\\Interfaces\\INetbook.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Interfaces\\INetbook.cs",
+              "RelativeToolTip": "Task_2\\Interfaces\\INetbook.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T13:17:28.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ITechFactory.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Factories\\ITechFactory.cs",
+              "RelativeDocumentMoniker": "Task_2\\Factories\\ITechFactory.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Factories\\ITechFactory.cs",
+              "RelativeToolTip": "Task_2\\Factories\\ITechFactory.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T13:28:33.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "KiaomiFactory.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Factories\\KiaomiFactory.cs",
+              "RelativeDocumentMoniker": "Task_2\\Factories\\KiaomiFactory.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Factories\\KiaomiFactory.cs",
+              "RelativeToolTip": "Task_2\\Factories\\KiaomiFactory.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T13:18:19.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ISmartphone.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Interfaces\\ISmartphone.cs",
+              "RelativeDocumentMoniker": "Task_2\\Interfaces\\ISmartphone.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Interfaces\\ISmartphone.cs",
+              "RelativeToolTip": "Task_2\\Interfaces\\ISmartphone.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T13:17:49.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ILaptop.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Interfaces\\ILaptop.cs",
+              "RelativeDocumentMoniker": "Task_2\\Interfaces\\ILaptop.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Interfaces\\ILaptop.cs",
+              "RelativeToolTip": "Task_2\\Interfaces\\ILaptop.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T13:17:16.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IEBook.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Interfaces\\IEBook.cs",
+              "RelativeDocumentMoniker": "Task_2\\Interfaces\\IEBook.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Interfaces\\IEBook.cs",
+              "RelativeToolTip": "Task_2\\Interfaces\\IEBook.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T13:17:39.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "KiaomiSmartphone.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Devices\\Kiaomi\\KiaomiSmartphone.cs",
+              "RelativeDocumentMoniker": "Task_2\\Devices\\Kiaomi\\KiaomiSmartphone.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Devices\\Kiaomi\\KiaomiSmartphone.cs",
+              "RelativeToolTip": "Task_2\\Devices\\Kiaomi\\KiaomiSmartphone.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T13:27:57.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "KiaomiEBook.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Devices\\Kiaomi\\KiaomiEBook.cs",
+              "RelativeDocumentMoniker": "Task_2\\Devices\\Kiaomi\\KiaomiEBook.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Devices\\Kiaomi\\KiaomiEBook.cs",
+              "RelativeToolTip": "Task_2\\Devices\\Kiaomi\\KiaomiEBook.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T13:27:43.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "KiaomiNetbook.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Devices\\Kiaomi\\KiaomiNetbook.cs",
+              "RelativeDocumentMoniker": "Task_2\\Devices\\Kiaomi\\KiaomiNetbook.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Devices\\Kiaomi\\KiaomiNetbook.cs",
+              "RelativeToolTip": "Task_2\\Devices\\Kiaomi\\KiaomiNetbook.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T13:27:30.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "KiaomiLaptop.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Devices\\Kiaomi\\KiaomiLaptop.cs",
+              "RelativeDocumentMoniker": "Task_2\\Devices\\Kiaomi\\KiaomiLaptop.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Devices\\Kiaomi\\KiaomiLaptop.cs",
+              "RelativeToolTip": "Task_2\\Devices\\Kiaomi\\KiaomiLaptop.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T13:27:14.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "BalaxySmartphone.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Devices\\Balaxy\\BalaxySmartphone.cs",
+              "RelativeDocumentMoniker": "Task_2\\Devices\\Balaxy\\BalaxySmartphone.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Devices\\Balaxy\\BalaxySmartphone.cs",
+              "RelativeToolTip": "Task_2\\Devices\\Balaxy\\BalaxySmartphone.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T13:26:11.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "BalaxyEBook.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Devices\\Balaxy\\BalaxyEBook.cs",
+              "RelativeDocumentMoniker": "Task_2\\Devices\\Balaxy\\BalaxyEBook.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Devices\\Balaxy\\BalaxyEBook.cs",
+              "RelativeToolTip": "Task_2\\Devices\\Balaxy\\BalaxyEBook.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T13:25:55.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IProneLaptop.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Devices\\IProne\\IProneLaptop.cs",
+              "RelativeDocumentMoniker": "Task_2\\Devices\\IProne\\IProneLaptop.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Devices\\IProne\\IProneLaptop.cs",
+              "RelativeToolTip": "Task_2\\Devices\\IProne\\IProneLaptop.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T13:20:48.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IProneNetbook.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Devices\\IProne\\IProneNetbook.cs",
+              "RelativeDocumentMoniker": "Task_2\\Devices\\IProne\\IProneNetbook.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Devices\\IProne\\IProneNetbook.cs",
+              "RelativeToolTip": "Task_2\\Devices\\IProne\\IProneNetbook.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T13:21:02.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "IProneEBook.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Devices\\IProne\\IProneEBook.cs",
+              "RelativeDocumentMoniker": "Task_2\\Devices\\IProne\\IProneEBook.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Devices\\IProne\\IProneEBook.cs",
+              "RelativeToolTip": "Task_2\\Devices\\IProne\\IProneEBook.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T13:21:16.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IProneSmartphone.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Devices\\IProne\\IProneSmartphone.cs",
+              "RelativeDocumentMoniker": "Task_2\\Devices\\IProne\\IProneSmartphone.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Devices\\IProne\\IProneSmartphone.cs",
+              "RelativeToolTip": "Task_2\\Devices\\IProne\\IProneSmartphone.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T13:21:24.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "BalaxyNetbook.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Devices\\Balaxy\\BalaxyNetbook.cs",
+              "RelativeDocumentMoniker": "Task_2\\Devices\\Balaxy\\BalaxyNetbook.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Devices\\Balaxy\\BalaxyNetbook.cs",
+              "RelativeToolTip": "Task_2\\Devices\\Balaxy\\BalaxyNetbook.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T13:25:42.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "BalaxyLaptop.cs",
+              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Devices\\Balaxy\\BalaxyLaptop.cs",
+              "RelativeDocumentMoniker": "Task_2\\Devices\\Balaxy\\BalaxyLaptop.cs",
+              "ToolTip": "C:\\Users\\User\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u0443\u0440\u043E\u043A\u0438\\KPZ\\Lab2\\Task_2\\Devices\\Balaxy\\BalaxyLaptop.cs",
+              "RelativeToolTip": "Task_2\\Devices\\Balaxy\\BalaxyLaptop.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T13:25:18.343Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

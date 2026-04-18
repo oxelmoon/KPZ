@@ -1,0 +1,6 @@
+[INFO]: File log: Application started
+[WARNING]: File log: Possible memory issue
+[ERROR]: File log: Application crashed
+[INFO]: File log: Application started
+[WARNING]: File log: Possible memory issue
+[ERROR]: File log: Application crashed
