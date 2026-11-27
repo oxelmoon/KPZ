@@ -1,0 +1,9 @@
+{
+  "player_name": "Гравець",
+  "theme": "classic",
+  "cell_size": 28,
+  "sound_enabled": true,
+  "custom_rows": 12,
+  "custom_cols": 12,
+  "custom_mines": 20
+}
