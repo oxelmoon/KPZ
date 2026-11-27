@@ -1,0 +1,15 @@
+C:\Users\Leon\Desktop\Tails\KPZ\Lab4\LightHTML\bin\Debug\net8.0\LightHTML.exe
+C:\Users\Leon\Desktop\Tails\KPZ\Lab4\LightHTML\bin\Debug\net8.0\LightHTML.deps.json
+C:\Users\Leon\Desktop\Tails\KPZ\Lab4\LightHTML\bin\Debug\net8.0\LightHTML.runtimeconfig.json
+C:\Users\Leon\Desktop\Tails\KPZ\Lab4\LightHTML\bin\Debug\net8.0\LightHTML.dll
+C:\Users\Leon\Desktop\Tails\KPZ\Lab4\LightHTML\bin\Debug\net8.0\LightHTML.pdb
+C:\Users\Leon\Desktop\Tails\KPZ\Lab4\LightHTML\obj\Debug\net8.0\LightHTML.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Leon\Desktop\Tails\KPZ\Lab4\LightHTML\obj\Debug\net8.0\LightHTML.AssemblyInfoInputs.cache
+C:\Users\Leon\Desktop\Tails\KPZ\Lab4\LightHTML\obj\Debug\net8.0\LightHTML.AssemblyInfo.cs
+C:\Users\Leon\Desktop\Tails\KPZ\Lab4\LightHTML\obj\Debug\net8.0\LightHTML.csproj.CoreCompileInputs.cache
+C:\Users\Leon\Desktop\Tails\KPZ\Lab4\LightHTML\obj\Debug\net8.0\LightHTML.sourcelink.json
+C:\Users\Leon\Desktop\Tails\KPZ\Lab4\LightHTML\obj\Debug\net8.0\LightHTML.dll
+C:\Users\Leon\Desktop\Tails\KPZ\Lab4\LightHTML\obj\Debug\net8.0\refint\LightHTML.dll
+C:\Users\Leon\Desktop\Tails\KPZ\Lab4\LightHTML\obj\Debug\net8.0\LightHTML.pdb
+C:\Users\Leon\Desktop\Tails\KPZ\Lab4\LightHTML\obj\Debug\net8.0\LightHTML.genruntimeconfig.cache
+C:\Users\Leon\Desktop\Tails\KPZ\Lab4\LightHTML\obj\Debug\net8.0\ref\LightHTML.dll
